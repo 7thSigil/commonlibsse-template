@@ -1,0 +1,39 @@
+{
+    __meta__ = {
+        version = "1.0"
+    },
+    ["windows|x64"] = {
+        ["cmake#31fecfc4"] = {
+            repo = {
+                branch = "master",
+                commit = "bf3dc23298196370a439567add01863c8631a3c4",
+                url = "https://gitlab.com/tboox/xmake-repo.git"
+            },
+            version = "3.31.8"
+        },
+        ["ninja#31fecfc4"] = {
+            repo = {
+                branch = "master",
+                commit = "bf3dc23298196370a439567add01863c8631a3c4",
+                url = "https://gitlab.com/tboox/xmake-repo.git"
+            },
+            version = "1.12.1"
+        },
+        ["rsm-binary-io#31fecfc4"] = {
+            repo = {
+                branch = "master",
+                commit = "bf3dc23298196370a439567add01863c8631a3c4",
+                url = "https://gitlab.com/tboox/xmake-repo.git"
+            },
+            version = "2.0.6"
+        },
+        ["spdlog#9c36f0a9"] = {
+            repo = {
+                branch = "master",
+                commit = "bf3dc23298196370a439567add01863c8631a3c4",
+                url = "https://gitlab.com/tboox/xmake-repo.git"
+            },
+            version = "v1.15.3"
+        }
+    }
+}

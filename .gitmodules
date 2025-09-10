@@ -1,0 +1,6 @@
+[submodule "lib"]
+	path = lib
+	url = https://github.com/powerof3/CommonLibSSE
+[submodule "lib/commonlibsse"]
+	path = lib/commonlibsse
+	url = https://github.com/powerof3/CommonLibSSE

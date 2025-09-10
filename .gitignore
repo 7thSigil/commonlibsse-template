@@ -1,0 +1,9 @@
+build/
+
+.idea/
+.vscode/
+.xmake/
+.clion/
+.idea/
+
+vsxmake*/
