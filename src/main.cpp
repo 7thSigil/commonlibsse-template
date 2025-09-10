@@ -2,7 +2,7 @@
 
 static void SKSEMessageHandler(SKSE::MessagingInterface::Message* message)
 {
-	auto consoleLog = RE::ConsoleLog::GetSingleton();
+	static auto consoleLog = RE::ConsoleLog::GetSingleton();
 	
 	switch (message->type) {
 
