@@ -6,7 +6,7 @@ add_defines("SKYRIM_SUPPORT_AE")
 includes("lib/commonlibsse")
 
 -- set project
-set_project("commonlibsse-template")
+set_project("SkyrimFallDamageFix")
 set_version("0.0.1")
 set_license("MIT")
 
@@ -28,9 +28,9 @@ target("commonlibsse-template")
 
     -- add commonlibsse plugin
     add_rules("commonlibsse.plugin", {
-        name = "commonlibsse-template",
+        name = "SkyrimFallDamageFix",
         author = "sigil",
-        description = "Template plugin for use with poe3's commonlibsse"
+        description = "SKSE64 Plugin that fixes the death slope engine bug"
     })
 
 	-- add_rules("copy_to_skyrim")

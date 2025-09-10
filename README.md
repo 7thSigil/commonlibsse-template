@@ -56,4 +56,4 @@ For more information on skyrim skse plugin creation and reverse engineering in g
 
 ### Credits
 
-This template was heavily inspired by fenix31415/CommonLibSSE and libxse/commonlibsse-template and a few other outdated templates
+This template was heavily inspired by [fenix31415/TemplatePluginSSE](https://github.com/fenix31415/TemplatePluginSSE), [libxse/commonlibsse-template](https://github.com/libxse/commonlibsse-template) and a few other more outdated templates
